@@ -1,0 +1,13 @@
+# Welcome to the RDB4Scanner wiki!
+
+Here you'll find solutions to all detected crash messages. Beware of false positives!
+
+## crashMsg1
+explain...
+solution...
+
+## crashMsg2
+explain...
+solution...
+
+### Beware of false positives!
